@@ -1,0 +1,21 @@
+ticket_id,subject,priority,status,category,created_date,sla_hours,hours_elapsed,assigned_to
+TKT-001,Laptop not booting after Windows update,High,Open,Windows Troubleshooting,2026-03-24,8,5.5,Niveditha C
+TKT-002,New starter onboarding - M365 account setup,Medium,In Progress,Onboarding,2026-03-24,24,12.0,Niveditha C
+TKT-003,Stripe API gateway timeout on trading dashboard,Critical,Open,FinTech Platform,2026-03-25,4,3.5,Unassigned
+TKT-004,Monitor flickering on trading floor desk 14,Low,Open,Hardware,2026-03-23,48,30.0,James R
+TKT-005,VPN connection drops during remote sessions,High,In Progress,Network,2026-03-24,8,6.2,Niveditha C
+TKT-006,Shopify integration plugin not loading in Chrome,Medium,Open,FinTech Platform,2026-03-25,24,2.0,Unassigned
+TKT-007,M365 license activation failed for new hire,High,Open,M365 Admin,2026-03-25,4,2.8,Niveditha C
+TKT-008,Conference room AV system no audio output,Medium,In Progress,Video Conferencing,2026-03-24,12,8.0,James R
+TKT-009,Offboarding - revoke access for leaver Emily T,High,In Progress,Offboarding,2026-03-25,4,1.5,Niveditha C
+TKT-010,Printer jam on 3rd floor shared printer,Low,Open,Hardware,2026-03-24,48,18.0,Unassigned
+TKT-011,Amazon seller portal SSO login failure,Critical,In Progress,FinTech Platform,2026-03-25,4,2.0,James R
+TKT-012,Request for second monitor - desk 22,Low,Pending,Hardware,2026-03-22,72,55.0,Unassigned
+TKT-013,Outlook calendar sync broken after M365 update,Medium,Open,M365 Admin,2026-03-25,24,3.0,Niveditha C
+TKT-014,eBay API credentials rotation needed,High,Pending,FinTech Platform,2026-03-24,8,7.0,James R
+TKT-015,Wi-Fi connectivity issue in meeting room B,Medium,Open,Network,2026-03-25,12,1.0,Unassigned
+TKT-016,New laptop deployment for finance team,Medium,In Progress,Hardware,2026-03-23,48,35.0,Niveditha C
+TKT-017,Teams video call dropping in boardroom,Medium,Pending,Video Conferencing,2026-03-24,12,9.5,James R
+TKT-018,Password reset for contractor account,Low,Open,Access Management,2026-03-25,24,0.5,Unassigned
+TKT-019,Windows Defender flagging internal trading tool,High,Open,Windows Troubleshooting,2026-03-25,8,1.0,Niveditha C
+TKT-020,Knowledge base article request - Stripe webhook setup,Low,Open,Knowledge Base,2026-03-25,72,0.2,Unassigned

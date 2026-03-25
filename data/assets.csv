@@ -1,0 +1,16 @@
+asset_id,asset_type,make_model,serial_number,assigned_to,department,status,purchase_date,warranty_end,location
+AST-001,Laptop,Dell Latitude 5540,DL5540-A0291,Sarah K,Engineering,Assigned,2024-06-15,2027-06-15,Desk 12
+AST-002,Laptop,Dell Latitude 5540,DL5540-A0292,Mike T,Trading,Assigned,2024-06-15,2027-06-15,Desk 08
+AST-003,Monitor,Dell U2723QE,DLU27-B1001,Sarah K,Engineering,Assigned,2024-03-10,2027-03-10,Desk 12
+AST-004,Monitor,Dell U2723QE,DLU27-B1002,Mike T,Trading,Assigned,2024-03-10,2027-03-10,Desk 08
+AST-005,Laptop,Lenovo ThinkPad T14s,LTP14-C3301,Emily T,Finance,Deprovisioning,2023-01-20,2026-01-20,Storage
+AST-006,Headset,Jabra Evolve2 75,JAB75-D4010,Sarah K,Engineering,Assigned,2025-01-05,2027-01-05,Desk 12
+AST-007,Laptop,Dell Latitude 5540,DL5540-A0293,Unassigned,,In Stock,2025-09-01,2028-09-01,IT Store
+AST-008,Monitor,LG 27UK850,LG27-E5501,Unassigned,,In Stock,2025-09-01,2028-09-01,IT Store
+AST-009,Docking Station,Dell WD22TB4,DLWD-F6601,Mike T,Trading,Assigned,2024-06-15,2027-06-15,Desk 08
+AST-010,Laptop,Apple MacBook Pro 14,AMBP-G7701,David L,Design,Assigned,2025-02-10,2028-02-10,Desk 31
+AST-011,Webcam,Logitech Brio 4K,LGB4K-H8801,Boardroom,,Assigned,2024-11-01,2026-05-01,Boardroom
+AST-012,AV System,Poly Studio X50,PLYX50-I9901,Meeting Room B,,Assigned,2024-08-20,2026-08-20,Meeting Room B
+AST-013,Laptop,Lenovo ThinkPad T14s,LTP14-C3302,Unassigned,,In Stock,2025-11-15,2028-11-15,IT Store
+AST-014,Monitor,Dell U2723QE,DLU27-B1003,Unassigned,,In Stock,2025-11-15,2028-11-15,IT Store
+AST-015,Keyboard,Logitech MX Keys,LGMX-J1101,Sarah K,Engineering,Assigned,2025-03-01,2027-03-01,Desk 12

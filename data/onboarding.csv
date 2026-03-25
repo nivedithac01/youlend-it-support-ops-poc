@@ -1,0 +1,11 @@
+task_id,employee_name,type,task,status,due_date,assigned_to
+ONB-001,Alex Rivera,Onboarding,Create M365 account and assign E3 license,Complete,2026-03-20,Niveditha C
+ONB-002,Alex Rivera,Onboarding,Deploy laptop with standard SOE image,Complete,2026-03-21,Niveditha C
+ONB-003,Alex Rivera,Onboarding,Configure Entra ID and MFA enrollment,In Progress,2026-03-25,Niveditha C
+ONB-004,Alex Rivera,Onboarding,Grant access to Stripe partner dashboard,Pending,2026-03-26,Niveditha C
+ONB-005,Alex Rivera,Onboarding,Add to Teams channels and distribution lists,Pending,2026-03-26,Niveditha C
+ONB-006,Emily Torres,Offboarding,Disable Active Directory account,Complete,2026-03-24,James R
+ONB-007,Emily Torres,Offboarding,Revoke M365 license and mailbox conversion,In Progress,2026-03-25,Niveditha C
+ONB-008,Emily Torres,Offboarding,Collect laptop and peripherals,Pending,2026-03-26,James R
+ONB-009,Emily Torres,Offboarding,Remove from eBay and Amazon partner portals,Pending,2026-03-26,Niveditha C
+ONB-010,Emily Torres,Offboarding,Archive user data and update asset register,Pending,2026-03-27,James R
